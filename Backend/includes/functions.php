@@ -71,4 +71,6 @@ function enrollUser($user_id, $course_id) {
     $stmt = $pdo->prepare("INSERT INTO enrollments (user_id, course_id) VALUES (?, ?)");
     return $stmt->execute([$user_id, $course_id]);
 }
+
+
 ?>
